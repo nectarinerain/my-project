@@ -1,0 +1,84 @@
+slug,numeric_expression,expression_with_hedge,hedge_type,span,sentence
+Obama-Islamic-State,9/11,9/11,none,"(15, 19)",Bush after the 9/11 attacks.
+ag-education,half,about half,≈,"(89, 99)","**Lots of Jobs in Agriculture**
+
+There are many jobs in agriculture every year, and only about half of them get filled by students who studied these subjects in college."
+ant-rafts,99 percent,about 99 percent,≈,"(50, 66)","They found out that almost all the ants' legs, or about 99 percent of 2,640 legs, were linked together."
+ant-rafts,half,half,none,"(68, 72)",They were surprised at how well the ants connected and thought only half would link up.
+apple-settlement,.5,.5,none,"(65, 67)","On Wednesday, the FTC said Apple agreed to give back at least $32.5 million to parents who didn’t know their kids were buying things in games."
+apple-settlement,.5,.5,none,"(20, 22)","In the FTC case, $32.5 million is just the starting refund amount."
+atomettes-reunion,.60,.60,none,"(132, 135)","There are pictures of them having fun in their youth, and keepsakes like a 1951 airplane ticket to Catalina Island that cost just $4.60."
+autism-babies,half,half,none,"(83, 87)","By the time they turned 2 years old, kids with autism looked at people’s eyes only half as much as kids without autism, according to a report in the journal Nature."
+china-pollution,.5,.5,none,"(87, 89)","**Big Air Pollution Problem in China**
+
+BEIJING — People in northern China live about 5.5 years less than those in the south, mostly because of bad air pollution, says a new study."
+china-pollution,.5,.5,none,"(85, 87)","People there were more likely to die from heart and lung problems, making them live 5.5 years less than those in the south."
+china-pollution,.5,.5,none,"(73, 75)","Because of the bad air, 500 million people in northern China lost about 2.5 billion years of their lives overall in the 1990s."
+china-pollution,.5,.5,none,"(86, 88)","Before, scientists used TSPs to measure pollution, but now they look at PM 10 and PM 2.5."
+china-pollution,.5,.5,none,"(4, 6)",PM 2.5 are very tiny particles that get deep into people's lungs and are more harmful.
+china-pollution,.5,.5,none,"(33, 35)","In parts of northeast China, PM 2.5 levels were over 1,000 micrograms per cubic meter in January."
+china-pollution,.5,.5,none,"(62, 64)","A report from Greenpeace and Peking University found that PM 2.5 pollution led to over 8,500 early deaths and $1 billion in losses in just four Chinese cities in 2012."
+china-pollution,.2,.2,none,"(54, 56)",Another study showed that air pollution caused about 1.2 million early deaths in China in 2010.
+eggs-organic,.5,.5,none,"(26, 28)","Every week, they produce 1.5 million eggs."
+eggs-organic,.99,.99,none,"(45, 48)","The eggs are a bit more expensive, costing $4.99 to $8.99 a dozen."
+eggs-organic,.99,.99,none,"(54, 57)","The eggs are a bit more expensive, costing $4.99 to $8.99 a dozen."
+eggs-organic,half,less than half,<,"(16, 30)","A survey showed less than half knew what ""pasture-raised"" means."
+girls-acl,half,half,none,"(23, 27)",Studies show that only half of athletes go back to playing as well as they did before the injury.
+gitmo-101,9/11,9/11,none,"(78, 82)","**Question: Why did they pick Guantanamo to hold people?**
+
+Answer: After the 9/11 attacks, U.S."
+halloween-biz,.99,.99,none,"(39, 42)",She found a cute Batman costume for $14.99.
+halloween-biz,.9,.9,none,"(96, 98)","She said, ""It's not just kids trick-or-treating anymore.""
+
+This year, people will spend about $6.9 billion on Halloween."
+halloween-biz,.34,.34,none,"(16, 19)",That's about $74.34 each.
+halloween-biz,.1,.1,none,"(59, 61)","Most Americans buy some Halloween sweets, spending about $2.1 billion on them."
+healthcare-law,half,Around half,≈,"(0, 11)",Around half of the 50 million Americans without insurance might get it through this law.
+horses-roundup,half,about half,≈,"(68, 78)","Out of BLM's 16 planned roundups, nine will happen in Nevada, where about half of the 37,000 wild horses and burros live."
+icebucket-phenomenon,.1,.1,none,"(12, 14)",A whopping 1.1 million new people gave money because of this fun challenge.
+icebucket-phenomenon,half,half,none,"(22, 26)","A few years ago, only half of Americans knew what ALS was."
+juice-danger,half,half,none,"(40, 44)",Four ounces of juice can be like eating half a cup of fresh fruit.
+lucy-qanda,.5,.5,none,"(11, 13)",She lived 3.5 million years ago and could walk on two legs like us.
+lucy-qanda,.5,.5,none,"(114, 116)","**Where to Search Next**
+
+Scientists are looking for more clues at places in Ethiopia and Kenya where bones from 2.5 to 3 million years ago might be found."
+nfl-investing,half,half,none,"(48, 52)",Thornhill suggests that first-year players save half of their money.
+obama-armenia,.5,.5,none,"(25, 27)","Starting in 1915, about 1.5 million Armenians were killed during the fall of the Ottoman Empire."
+obama-immigration-speech,half,more than half,>,"(48, 62)","Although Obama's new measures help many people, more than half of the 11 million undocumented immigrants in the U.S."
+obama-immigration-speech,.1,.1,none,"(38, 40)",The Obama administration hopes about 4.1 million people will qualify.
+perry-presannounce,.5,.5,none,"(48, 50)","He said that when he was in office, Texas made 1.5 million new jobs."
+predatoryfish-decline,90 percent,more than 90 percent,>,"(24, 44)","Thanks to better rules, more than 90 percent of U.S."
+predatoryfish-decline,30 percent,almost 30 percent,≈,"(15, 32)","But worldwide, almost 30 percent of fish are overfished, especially in developing countries that need better rules for catching fish."
+schoollunch-fail,.5,.5,none,"(83, 85)","Here are some of the big gaps the study noticed:
+
+- **Fruit:** School lunches had 2.5 cups of fruit, but home-packed lunches for elementary kids only had 0.33 cups, and middle schoolers had 0.29 cups."
+schoollunch-fail,0.33,0.33,none,"(154, 158)","Here are some of the big gaps the study noticed:
+
+- **Fruit:** School lunches had 2.5 cups of fruit, but home-packed lunches for elementary kids only had 0.33 cups, and middle schoolers had 0.29 cups."
+schoollunch-fail,0.29,0.29,none,"(190, 194)","Here are some of the big gaps the study noticed:
+
+- **Fruit:** School lunches had 2.5 cups of fruit, but home-packed lunches for elementary kids only had 0.33 cups, and middle schoolers had 0.29 cups."
+schoollunch-fail,.75,.75,none,"(38, 41)",- **Vegetables:** School lunches had 3.75 cups of vegetables.
+schoollunch-fail,0.07,0.07,none,"(52, 56)","In contrast, little ones with home lunches had just 0.07 cups, and middle schoolers had 0.11 cups."
+schoollunch-fail,0.11,0.11,none,"(88, 92)","In contrast, little ones with home lunches had just 0.07 cups, and middle schoolers had 0.11 cups."
+schoollunch-fail,0.22,0.22,none,"(120, 124)","- **Whole Grains:** Kids are supposed to get 4 ounces of whole grains at lunch, but home-packed lunches had much less - 0.22 ounces for elementary kids and 0.31 ounces for middle schoolers."
+schoollunch-fail,0.31,0.31,none,"(156, 160)","- **Whole Grains:** Kids are supposed to get 4 ounces of whole grains at lunch, but home-packed lunches had much less - 0.22 ounces for elementary kids and 0.31 ounces for middle schoolers."
+schoollunch-fail,.87,.87,none,"(130, 133)","- **Meat/Alternatives:** School lunches had 8-10 ounces of meat or meat alternatives, but home lunches had way less - only about 1.87 ounces for younger kids and 1.63 ounces for older students."
+schoollunch-fail,.63,.63,none,"(163, 166)","- **Meat/Alternatives:** School lunches had 8-10 ounces of meat or meat alternatives, but home lunches had way less - only about 1.87 ounces for younger kids and 1.63 ounces for older students."
+schoollunch-fail,.43,.43,none,"(27, 30)","Elementary kids had about 4.43 ounces of sugary drinks, while middle schoolers had more salty snacks and less dessert."
+schoollunch-fail,.93,.93,none,"(47, 50)","The average cost for home-packed lunches was $1.93, while a school lunch costs about $1.80."
+schoollunch-fail,.80,.80,none,"(87, 90)","The average cost for home-packed lunches was $1.93, while a school lunch costs about $1.80."
+schoollunch-fail,.76,.76,none,"(42, 45)","For middle schoolers, home lunches cost $1.76, still cheaper than $2.05 for a school lunch."
+schoollunch-fail,.05,.05,none,"(68, 71)","For middle schoolers, home lunches cost $1.76, still cheaper than $2.05 for a school lunch."
+scjohnson-building,2:30,2:30,none,"(3, 7)",to 2:30 p.m.
+sleepy-schooltimes,.5,.5,none,"(33, 35)",sleep less than the recommended 8.5 to 9.5 hours a night.
+sleepy-schooltimes,.5,.5,none,"(40, 42)",sleep less than the recommended 8.5 to 9.5 hours a night.
+teen-tracking,70 percent,70 percent,none,"(83, 93)",The device helps reduce bad driving habits like distractions and speeding by 65 to 70 percent.
+ukraine-poverty,.3,.3,none,"(61, 63)","But last year, Ukraine’s government gave the military only $1.3 billion instead of the $11.3 billion they needed."
+ukraine-poverty,.3,.3,none,"(90, 92)","But last year, Ukraine’s government gave the military only $1.3 billion instead of the $11.3 billion they needed."
+us-climatechange,one-third,more than one-third,>,"(30, 49)",and China are responsible for more than one-third of it.
+warthog-plane,.5,.5,none,"(62, 64)",The Air Force says that getting rid of the A-10s could save $3.5 billion over five years.
+wildfire-deaths,4:30,4:30,none,"(3, 7)",At 4:30 p.m.
+woollymammoth-ribs,.6,.6,none,"(45, 47)","Only one elephant had a cervical rib, about 3.6% of the elephants studied."
+worldwomen-rights,half,half,none,"(23, 27)","Although women make up half of the world's people, only about 1 in 5 members of parliament are women."
+worldwomen-rights,Half,Half,none,"(0, 4)","Half of all women work, but they often earn less than men."

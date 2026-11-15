@@ -1,0 +1,95 @@
+slug,numeric_expression,expression_with_hedge,hedge_type,span,sentence
+Obama-Islamic-State,9/11,9/11,none,"(28, 32)",Al-Qaida was blamed for the 9/11 attacks in the U.S.
+ag-education,half,Almost half,≈,"(0, 11)",Almost half of them go to people who studied agriculture in college.
+ant-rafts,half,half,none,"(22, 26)","""We thought oh, maybe half the ants would be linked.""
+
+## It's Ancient History To The Ants
+
+The ants placed themselves at 90-degree angles."
+apple-settlement,.5,.5,none,"(65, 67)","On Wednesday, the FTC said that Apple will give back at least $32.5 million to parents, like Nussbaum."
+apple-settlement,one-third,nearly one-third,≈,"(12, 28)",Apple keeps nearly one-third of the money from all app purchases.
+apple-settlement,.5,.5,none,"(27, 29)",Apple must pay at least $32.5 million.
+autism-babies,half,half,none,"(35, 39)","In the study, eye contact was only half that of children without autism."
+business-apprenticeships,half,almost half,≈,"(11, 22)","Right now, almost half the students who go to a four-year college leave without a diploma, a Harvard report said."
+butterfly-genes,three-fourths,About three-fourths,≈,"(0, 19)",About three-fourths of the swallowtail butterfly ladies are safe from predators.
+china-pollution,half,half,none,"(47, 51)",The study shows people live for about five and half years less in northern China than in southern China.
+china-pollution,.5,.5,none,"(61, 63)",The researchers say that 500 million people altogether lost 2.5 billion years from their lives  in the 1990s.
+china-pollution,half,half,none,"(27, 31)",New York City doesn't have half as many people.
+china-pollution,one-third,nearly one-third,≈,"(54, 70)",Some companies must cut down their smoke and waste by nearly one-third in the next four years.
+china-pollutionapp,1/2,1/2,none,"(83, 86)",It showed that air pollution cuts short the lives of people in northern China by 5 1/2 years.
+china-pollutionapp,two-thirds,two-thirds,none,"(25, 35)","Right now, coal provides two-thirds of China's power."
+china-pollutionapp,half,at least half,>,"(17, 30)",Coal also causes at least half of China's pollution.
+chinese-teachers,quarter,quarter,none,"(4, 11)",One-quarter of elementary schools had language classes in 2008.
+colombian-avocado,.3,.3,none,"(18, 20)","In 2014, it sold 1.3 billion pounds of avocados here."
+concussion-academicproblems,half,More than half,>,"(0, 14)",More than half of the students still had headaches.
+france-school,quarter,quarter,none,"(8, 15)",About a quarter of the country's elementary schools have already changed their calendars.
+france-school,half,Almost half,≈,"(0, 11)",Almost half of French students have had to repeat a grade by age 15.
+france-school,quarter,quarter,none,"(9, 16)",Nearly a quarter drop out.
+girls-acl,half,About half,≈,"(0, 10)",About half the athletes were never able to play as well as they had before their injury.
+gitmo-101,half,More than half,>,"(0, 14)",More than half have been cleared for release or transfer to other countries.
+gitmo-101,half,More than half,>,"(0, 14)",More than half of the men being held are from Yemen.
+government-shutdown,half,more than half,>,"(30, 44)",The government estimated that more than half of the 2 million federal employees would stay home.
+halloween-biz,.9,.9,none,"(22, 24)",Shoppers will spend $6.9 billion on Halloween this year.
+halloween-biz,.34,.34,none,"(17, 20)",That is about $74.34 spent by each person.
+halloween-biz,.1,.1,none,"(33, 35)","They will probably spend about $2.1 billion, slightly less than last year."
+halloween-biz,half,Almost half,≈,"(0, 11)",Almost half of Americans also will carve a fresh pumpkin.
+halloween-biz,quarter,quarter,none,"(4, 11)",One-quarter of its sales each year come from Halloween.
+healthcare-law,half,at least half,>,"(23, 36)",The government expects at least half of them will eventually be covered.
+healthcare-law,56 percent,56 percent,none,"(45, 55)",But a survey released over the weekend found 56 percent of Americans do not approve of cutting off funding to expand coverage for the uninsured.
+icebucket-phenomenon,.3,.3,none,"(59, 61)","Since July 29, the ALS Association has raised more than $53.3 million."
+juice-danger,.1,.1,none,"(62, 64)",The drinks are so popular that juice-maker Jamba Juice had $55.1 million in sales in just 13 weeks.
+juice-danger,half,about half,≈,"(28, 38)",Yet most Americans only eat about half the fiber they should.
+leprosy-stigma,half,more than half,>,"(15, 29)",India makes up more than half of new leprosy cases in the world.
+lucy-qanda,1/2,1/2,none,"(16, 19)",She was about 3 1/2 feet tall and walked the Earth 3.5 million years ago.
+lucy-qanda,.5,.5,none,"(52, 54)",She was about 3 1/2 feet tall and walked the Earth 3.5 million years ago.
+lucy-qanda,.5,.5,none,"(84, 86)",She also showed us that early humans began walking upright on two legs as early as 3.5 million years ago.
+lucy-qanda,.3,.3,none,"(57, 59)",Scientists think that our human ancestors began between 2.3 million and 3 million years ago.
+lucy-qanda,.5,.5,none,"(40, 42)",They will look in rock that is between 2.5 million and 3 million years old to find human bones.
+martian-mojave,Half,Half,none,"(0, 4)",Half a dozen NASA scientists are on hand to help with the test.
+military-recruiting,99 percent,99 percent,none,"(23, 33)","## Out Of Luck
+
+Today, 99 percent of new soldiers have graduated from high school."
+nba-stats,half,half,none,"(35, 39)","""Points per possession, per second half, per first quarter …""
+
+The system can also track injuries."
+nba-stats,quarter,quarter,none,"(51, 58)","""Points per possession, per second half, per first quarter …""
+
+The system can also track injuries."
+nfl-investing,three-fourths,more than three-fourths,>,"(42, 65)","In 2009, Sports Illustrated reported that more than three-fourths of NFL players have money troubles within two years after they stop playing."
+obama-armenia,.5,.5,none,"(67, 69)","Speier said: ""I will call it a genocide everywhere I go.""
+
+Around 1.5 million Armenians were killed beginning in 1915."
+obama-immigration-speech,Half,Half,none,"(0, 4)",Half of them won't have their problems solved.
+obama-immigration-speech,.1,.1,none,"(7, 9)",About 4.1 million people could qualify.
+obama-senegal,half,about half,≈,"(9, 19)",He spent about half an hour in the two-story salmon-colored slave house.
+obesity-graduation,half,about half,≈,"(56, 66)","## Scientists Say Something Must Be Done
+
+Overall, only about half of the obese students finished high school."
+obesity-graduation,three-quarters,More than three-quarters,>,"(0, 24)",More than three-quarters of their slimmer classmates did.
+osprey-makeover,.5,.5,none,"(14, 16)","They cost $122.5 million each, according to Sen."
+pearlharbor-survivors,half,More than half,>,"(0, 14)",More than half his body was burned.
+perry-presannounce,.5,.5,none,"(58, 60)","During Perry's last seven years in office, Texas created 1.5 million new jobs."
+physics-nobel,.1,.1,none,"(38, 40)","In addition, each winner receives a $1.1 million prize."
+physics-nobel,One-fourth,One-fourth,none,"(31, 41)","## They Knew They Could Do It
+
+One-fourth of our electricity use is from lights, said Olle Inganäs."
+pierson-resignation,7:19,7:19,none,"(60, 64)",Gonzalez climbed over the north fence of the White House at 7:19 p.m.
+poverty-hike,half,half,none,"(17, 21)","In Philadelphia, half of the first Summer Search class finished college."
+predatoryfish-decline,two-thirds,more than two-thirds,>,"(37, 57)",Humans have reduced their numbers by more than two-thirds.
+satellite-movies,three-fourths,about three-fourths,≈,"(27, 46)","## The New Network
+
+Today, about three-fourths of the screens in the U.S."
+sleepy-schooltimes,.5,.5,none,"(46, 48)",Doctors say that teenagers should sleep from 8.5 to 9.5 hours each night.
+sleepy-schooltimes,.5,.5,none,"(53, 55)",Doctors say that teenagers should sleep from 8.5 to 9.5 hours each night.
+teen-tracking,70 percent,Around 70 percent,≈,"(0, 17)","Around 70 percent of parents thought their teenagers were ""almost always"" obeying graduated licensing rules."
+teen-tracking,43 percent,43 percent,none,"(14, 24)",But as few as 43 percent of teenagers said they did.
+ukraine-poverty,.3,.3,none,"(65, 67)","The plan calls for about 131 billion hryvnia a year, or about $11.3 billion."
+ukraine-poverty,.6,.6,none,"(23, 25)",So it allocated just 15.6 billion hryvnia.
+ukraine-poverty,.3,.3,none,"(9, 11)",That's $1.3 billion in U.S.
+us-climatechange,quarter,quarter,none,"(61, 68)",He set a new goal for the country: lowering pollution by one-quarter by 2025.
+us-climatechange,one-third,more than one-third,>,"(30, 49)",and China are responsible for more than one-third of the world's greenhouse gases.
+warthog-plane,.5,.5,none,"(104, 106)","## First Of Many Budget Battles
+
+The Air Force said that getting rid of the A-10s would save it about $3.5 billion."
+wildfire-deaths,4:30,4:30,none,"(46, 50)","Officials lost radio contact with the crew at 4:30 p.m., said a sheriff's spokesman."
+worldwomen-rights,half,Nearly half,≈,"(0, 11)",Nearly half of all grade school students are now girls.
