@@ -1,9 +1,9 @@
-#### So far, at the Experimental Compulational Linguistics Ensemble (ECOLE) Lab, I worked on a research project focused on extracting numerical expressions (especially proportions and quantities) from natural language text. The goal was to build a preprocessing pipeline that could support downstream tasks like risk modeling, interpretability, and linguistic pattern analysis.
+#### So far, at the Experimental Computational Linguistics Ensemble (ECOLE) Lab, I worked on a research project focusing on extracting numerical expressions (especially proportions and quantities) from natural language text. This program was ran on the Newsela corpus, which consists of educational texts simplified to different grades levels(k-12) by professional editors. The goal was to build a preprocessing pipeline that could support downstream educational text simplification educational technology involving LLM's. 
 
 ✅ My Contributions
 
-Hedge Layer Design:
-Implemented logic to detect linguistic hedges surrounding numerical expressions (e.g., almost, around, at least, fewer than), inspired by works like Dubois (1987) and Crystal (1988).
+Hedge Extractor Design:
+Implemented logic to detect linguistic hedges surrounding numerical expressions (e.g., almost, around, at least, fewer than), using an index introduced by Dubois (1987) and Crystal (1988).
 
 Span-Based Extraction:
 Developed functions to locate numerical expressions and expand their spans based on nearby modifiers, using tokenization and pattern matching.
